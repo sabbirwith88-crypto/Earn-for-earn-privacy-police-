@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Earn For Earn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+        }
+        
+        :root {
+            --bg-primary: #000000;
+            --bg-secondary: #111111;
+            --bg-card: #1a1a1a;
+            --text-primary: #ffffff;
+            --text-secondary: #cccccc;
+            --border: #333333;
+            --shadow: rgba(0, 0, 0, 0.5);
+            --purple: #8a2be2;
+            --purple-dark: #6a0dad;
+            --blue: #2b6de2;
+            --success: #4CAF50;
+            --warning: #ff9800;
+            --error: #f44336;
+        }
+        
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--purple), var(--blue));
+            border-radius: 3px;
+        }
+        
+        .logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.2rem;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 25px rgba(138, 43, 226, 0.3);
+        }
+        
+        h1 {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+            background: linear-gradient(45deg, var(--purple), var(--blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+        
+        .last-updated {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .last-updated i {
+            color: var(--purple);
+        }
+        
+        .section {
+            background-color: var(--bg-card);
+            border-radius: 20px;
+            padding: 28px;
+            margin-bottom: 25px;
+            border: 1px solid var(--border);
+            box-shadow: 0 8px 20px var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-2px);
+            border-color: var(--purple);
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 15px;
+        }
+        
+        .section-title i {
+            color: var(--purple);
+            width: 32px;
+            font-size: 1.4rem;
+        }
+        
+        .subsection {
+            margin-bottom: 25px;
+            padding-left: 18px;
+            border-left: 3px solid var(--purple);
+        }
+        
+        .subsection h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .subsection h4 {
+            font-size: 1.1rem;
+            margin: 18px 0 10px;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+        
+        p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 25px;
+            color: var(--text-secondary);
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        li strong {
+            color: white;
+        }
+        
+        .highlight {
+            color: white;
+            font-weight: 600;
+            background: linear-gradient(90deg, rgba(138, 43, 226, 0.2), transparent);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+            color: white;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+        
+        .note-box {
+            background-color: var(--bg-secondary);
+            border-left: 4px solid var(--blue);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border: 1px solid var(--border);
+        }
+        
+        .note-box i {
+            color: var(--blue);
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+        
+        .warning-box {
+            background-color: rgba(255, 152, 0, 0.1);
+            border-left: 4px solid var(--warning);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border: 1px solid var(--border);
+        }
+        
+        .warning-box i {
+            color: var(--warning);
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+        
+        .security-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #1a1a1a, #222);
+            padding: 8px 16px;
+            border-radius: 30px;
+            border: 1px solid var(--purple);
+            margin: 5px 0;
+            font-size: 0.9rem;
+        }
+        
+        .security-badge i {
+            color: var(--purple);
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 14px 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background-color: var(--bg-secondary);
+            color: var(--text-primary);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            min-width: 180px;
+            justify-content: center;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(138, 43, 226, 0.3);
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(138, 43, 226, 0.4);
+        }
+        
+        .btn:hover {
+            background-color: #333;
+            transform: translateY(-2px);
+            border-color: var(--purple);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--purple);
+            transform: translateY(-2px);
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, #1a1a1a, #222);
+            border-radius: 16px;
+            padding: 25px;
+            margin-top: 25px;
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+        
+        .contact-info p {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .contact-info i {
+            color: var(--purple);
+            width: 24px;
+            font-size: 1.1rem;
+        }
+        
+        .encryption-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .encryption-item {
+            background: var(--bg-secondary);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+        
+        .encryption-item i {
+            font-size: 2rem;
+            color: var(--purple);
+            margin-bottom: 10px;
+        }
+        
+        .encryption-item span {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .encryption-item strong {
+            display: block;
+            color: white;
+            margin-bottom: 5px;
+        }
+        
+        hr {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 25px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 1.9rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .button-group {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+            
+            .encryption-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-shield-heart"></i>
+            </div>
+            <h1>Privacy Policy</h1>
+            <div class="last-updated">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Last Updated: February 22, 2026</span>
+            </div>
+            <div style="margin-top: 15px;">
+                <span class="security-badge">
+                    <i class="fas fa-lock"></i> AES-256 & bcrypt
+                </span>
+                <span class="security-badge" style="margin-left: 10px;">
+                    <i class="fas fa-database"></i> Firebase Secure
+                </span>
+            </div>
+        </div>
+
+        <!-- Introduction -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-shield-alt"></i>
+                <span>Our Commitment to Your Privacy</span>
+            </div>
+            <p>At <strong>Earn For Earn</strong>, your privacy is our top priority. We are committed to protecting your personal information with the highest security standards. This Privacy Policy explains in detail how we collect, use, and safeguard your data when you use our application. Our app is designed to provide earning opportunities through general tasks, game tasks, and a referral program.</p>
+            <p>We believe in complete transparency. If you have any questions about this policy, you can contact us anytime through our support email.</p>
+            
+            <div class="note-box">
+                <i class="fas fa-check-circle"></i>
+                <strong>Simple Promise:</strong> We only collect what's necessary to provide our earning services. Your data is stored securely and never sold to third parties. We use Firebase (Google) for secure authentication and real-time database services.
+            </div>
+        </div>
+
+        <!-- 1. Information We Collect -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-database"></i>
+                <span>1. Information We Collect</span>
+            </div>
+            
+            <div class="subsection">
+                <h3>1.1 Personal Information You Provide</h3>
+                <p>When you register and use Earn For Earn, we collect the following information:</p>
+                <ul>
+                    <li><strong>Email Address</strong> - Used for account creation, login, and communication about withdrawals and important updates.</li>
+                    <li><strong>Password</strong> - Stored using strong bcrypt hashing via Firebase Authentication – we never store plain text passwords.</li>
+                    <li><strong>Referral Code</strong> - If you use or share a referral code, we track this to provide bonuses (200 Coin per referral).</li>
+                    <li><strong>Binance/Payoneer Details</strong> - When you request a withdrawal, you provide your Binance email/UID or Payoneer email. This is used only to process your payment and is stored securely.</li>
+                    <li><strong>Game Verification Codes</strong> - Codes submitted for game tasks (e.g., Green Road, Zombie Road) are stored to verify task completion and prevent fraud. Fake codes lead to permanent bans.</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <h3>1.2 Usage Data We Collect Automatically</h3>
+                <ul>
+                    <li><strong>Task Completion History</strong> - Records of general tasks (3 Coin each) and game tasks (40-1200 Coin) you complete, including timestamps.</li>
+                    <li><strong>Withdrawal History</strong> - Complete record of your withdrawal requests, amounts, methods (Binance/Payoneer), and status (pending/approved/rejected).</li>
+                    <li><strong>Referral Information</strong> - Friends you've referred and bonuses earned (200 Coin per referral).</li>
+                    <li><strong>Daily Task Counts</strong> - Number of tasks completed each day to enforce fair usage limits (10 attempts per general task, 100 total daily). Game tasks are limited to 1 per game per day.</li>
+                    <li><strong>Account Balance</strong> - Your current Coin balance and total lifetime earnings.</li>
+                    <li><strong>IP Address</strong> - Collected for security purposes (e.g., preventing multiple accounts, fraud detection).</li>
+                </ul>
+            </div>
+            
+            <div class="warning-box">
+                <i class="fas fa-exclamation-triangle"></i>
+                <strong>Important:</strong> We do NOT collect sensitive financial information like bank account numbers, credit card details, or full Binance account passwords. Your Binance/Payoneer email/UID is only used to send your withdrawal payments.
+            </div>
+        </div>
+
+        <!-- 2. How We Store Your Data (Security) -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-lock"></i>
+                <span>2. How We Store Your Data (Strong Security)</span>
+            </div>
+            
+            <p>We take data security extremely seriously. All your information is stored using enterprise-grade security measures provided by Firebase (Google Cloud Platform):</p>
+            
+            <div class="encryption-box">
+                <div class="encryption-item">
+                    <i class="fas fa-hashtag"></i>
+                    <strong>bcrypt Hashing</strong>
+                    <span>Passwords are hashed via Firebase Auth, never stored in plain text</span>
+                </div>
+                <div class="encryption-item">
+                    <i class="fas fa-lock"></i>
+                    <strong>AES-256 Encryption</strong>
+                    <span>Data at rest encrypted by Google Cloud</span>
+                </div>
+                <div class="encryption-item">
+                    <i class="fas fa-shield"></i>
+                    <strong>TLS 1.3</strong>
+                    <span>All data encrypted in transit</span>
+                </div>
+                <div class="encryption-item">
+                    <i class="fas fa-database"></i>
+                    <strong>Firebase Security</strong>
+                    <span>Protected with access rules and authentication</span>
+                </div>
+            </div>
+            
+            <p><strong>Storage Methods:</strong></p>
+            <ul>
+                <li><span class="highlight">Passwords:</span> Handled by Firebase Authentication using strong bcrypt hashing with salt.</li>
+                <li><span class="highlight">Personal & Financial Data:</span> Stored in Firebase Realtime Database with strict security rules, accessible only with proper authentication.</li>
+                <li><span class="highlight">Backups:</span> Regular encrypted backups by Google Cloud for disaster recovery.</li>
+                <li><span class="highlight">Access Control:</span> Only the app owner (admin) has access via Firebase console, protected by Google's 2-factor authentication.</li>
+            </ul>
+            
+            <div class="note-box">
+                <i class="fas fa-check-circle"></i>
+                <strong>Security First:</strong> We rely on Google Firebase, which follows industry standards (ISO 27001, SOC 1/2/3) used by banks and financial institutions.
+            </div>
+        </div>
+
+        <!-- 3. How We Use Your Information -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-tasks"></i>
+                <span>3. How We Use Your Information</span>
+            </div>
+            
+            <p>We use your data only for legitimate purposes directly related to providing our earning service:</p>
+            
+            <ul>
+                <li><span class="highlight">Account Management</span> - Creating and maintaining your account, verifying login credentials.</li>
+                <li><span class="highlight">Processing Withdrawals</span> - Sending your earned Coin to your Binance or Payoneer account (minimum 1000 Coin, monthly window 3rd-9th).</li>
+                <li><span class="highlight">Referral Program</span> - Tracking referrals and adding bonus Coin (200 per referral).</li>
+                <li><span class="highlight">Fair Usage Enforcement</span> - Ensuring no one exceeds daily task limits (general tasks: 10 each, 100 total; game tasks: 1 per game).</li>
+                <li><span class="highlight">Customer Support</span> - Responding to your questions and issues via email/Telegram.</li>
+                <li><span class="highlight">Security & Fraud Prevention</span> - Detecting and preventing cheating (fake game codes, multiple accounts, bots) leading to permanent bans.</li>
+                <li><span class="highlight">Payment Records</span> - Maintaining withdrawal history for your reference and for resolving disputes.</li>
+            </ul>
+            
+            <div class="warning-box">
+                <i class="fas fa-ban"></i>
+                <strong>We DO NOT:</strong> Sell your data, share with marketing companies, use for advertising profiling, or track you outside this app.
+            </div>
+        </div>
+
+        <!-- 4. Data Sharing -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-share-alt"></i>
+                <span>4. Data Sharing</span>
+            </div>
+            
+            <p>We do not sell, rent, or trade your personal information. The only sharing that occurs is strictly necessary for the app to function:</p>
+            
+            <ul>
+                <li><span class="highlight">Firebase (Google)</span> - All data is hosted on Firebase. Google acts as a data processor. Their privacy policy applies to the infrastructure level. <a href="https://firebase.google.com/support/privacy" target="_blank" style="color: var(--purple);">Learn more</a>.</li>
+                <li><span class="highlight">Legal Requirements</span> - If required by law, court order, or government regulation, we may disclose information.</li>
+                <li><span class="highlight">With Your Consent</span> - If you explicitly ask us to share something (rare cases).</li>
+            </ul>
+            
+            <p><strong>No Third-Party Marketing:</strong> We do not share your email, name, or any personal data with advertisers or marketing companies. Your email and Binance/Payoneer details remain strictly confidential.</p>
+        </div>
+
+        <!-- 5. Data Retention -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-clock"></i>
+                <span>5. Data Retention</span>
+            </div>
+            
+            <p>We keep your information only as long as necessary:</p>
+            
+            <ul>
+                <li><strong>Active Accounts:</strong> All data is kept while your account is active.</li>
+                <li><strong>Withdrawal History:</strong> Permanently kept for financial records and to resolve disputes. This includes amount, date, method, and status.</li>
+                <li><strong>Task Data:</strong> Daily counts reset every 24 hours. Historical task data (which tasks, when) is kept to calculate total earnings and for fraud analysis.</li>
+                <li><strong>Deleted Accounts:</strong> When you request account deletion, all personal data (email, hashed password, withdrawal details, task history) is permanently removed from the active database within 30 days. Backups are retained for up to 90 days and then purged.</li>
+            </ul>
+        </div>
+
+        <!-- 6. Your Rights -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-user-check"></i>
+                <span>6. Your Rights</span>
+            </div>
+            
+            <p>You have complete control over your data:</p>
+            
+            <ul>
+                <li><span class="highlight">Access Your Data</span> - You can view all your information in the app (balance, task history, withdrawal history, referrals).</li>
+                <li><span class="highlight">Update Information</span> - You can change your password via the app. To update your email or Binance/Payoneer details, contact support.</li>
+                <li><span class="highlight">Delete Your Account</span> - Request account deletion via email. We will remove your personal data within 30 days.</li>
+                <li><span class="highlight">Export Data</span> - Request a copy of all your data in a readable format (JSON/CSV) by emailing us.</li>
+            </ul>
+            
+            <p>To exercise these rights, email us at <strong>earnforearnsuportteam@gmail.com</strong> with your request and registered email.</p>
+        </div>
+
+        <!-- 7. Children's Privacy -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-child"></i>
+                <span>7. Children's Privacy</span>
+            </div>
+            
+            <p>Earn For Earn is strictly for users aged 18 and above. We do not knowingly collect information from anyone under 18. If we discover that a user is under 18, we will immediately delete their account and all associated data. If you believe a minor is using our app, please notify us immediately.</p>
+            
+            <div class="note-box">
+                <i class="fas fa-gavel"></i>
+                <strong>Age Requirement:</strong> By using this app, you confirm that you are at least 18 years old.
+            </div>
+        </div>
+
+        <!-- 8. Security Measures - Detailed -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-shield-virus"></i>
+                <span>8. Security Measures We Implement</span>
+            </div>
+            
+            <p>We use multiple layers of security to protect your data:</p>
+            
+            <ul>
+                <li><strong>Encryption in Transit:</strong> All data sent between your device and Firebase servers is encrypted using TLS 1.3.</li>
+                <li><strong>Encryption at Rest:</strong> Your personal data is encrypted on Google Cloud servers using AES-256.</li>
+                <li><strong>Password Hashing:</strong> Firebase Auth uses bcrypt with salt, making passwords irreversible.</li>
+                <li><strong>Database Security Rules:</strong> Firebase rules ensure users can only read/write their own data.</li>
+                <li><strong>Authentication Required:</strong> All API requests require valid Firebase Auth tokens.</li>
+                <li><strong>Ban System:</strong> Cheaters (fake codes, bots) are permanently banned and their data flagged.</li>
+            </ul>
+            
+            <div class="note-box">
+                <i class="fas fa-shield-heart"></i>
+                <strong>Our Promise:</strong> We rely on Google's world-class security infrastructure. Your data's safety is our #1 priority.
+            </div>
+        </div>
+
+        <!-- 9. Changes to This Policy -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-sync-alt"></i>
+                <span>9. Changes to This Policy</span>
+            </div>
+            
+            <p>We may update this Privacy Policy occasionally to reflect changes in our practices or for legal reasons. When we make significant changes:</p>
+            <ul>
+                <li>The "Last Updated" date at the top will be revised.</li>
+                <li>We may notify you via email or through the app for major changes.</li>
+                <li>We encourage you to review this page periodically.</li>
+            </ul>
+            <p>Continued use of the app after changes means you accept the updated policy.</p>
+        </div>
+
+        <!-- 10. Contact Information -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-envelope"></i>
+                <span>10. Contact Us</span>
+            </div>
+            
+            <p>If you have any questions, concerns, or requests regarding your privacy or this policy, please contact us:</p>
+            
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> earnforearnsuportteam@gmail.com</p>
+                <p><i class="fab fa-telegram"></i> <strong>Telegram:</strong> @earnforearnsuportteam</p>
+                <p><i class="fas fa-clock"></i> <strong>Response Time:</strong> Within 24-48 hours</p>
+                <p><i class="fas fa-check-circle"></i> <strong>Data Requests:</strong> For account deletion or data export, please email with subject "PRIVACY REQUEST - [Your Email]".</p>
+            </div>
+            
+            <div class="warning-box" style="margin-top: 20px;">
+                <i class="fas fa-database"></i>
+                <strong>Account Deletion Request:</strong> To delete your account and all associated data, send an email from your registered email address with the subject "DELETE MY ACCOUNT". We'll process within 7 days.
+            </div>
+        </div>
+
+        <!-- 11. Consent -->
+        <div class="section">
+            <div class="section-title">
+                <i class="fas fa-check-circle"></i>
+                <span>11. Your Consent</span>
+            </div>
+            
+            <p>By using Earn For Earn, you confirm that:</p>
+            <ul>
+                <li>You are at least 18 years old.</li>
+                <li>You have read and understood this Privacy Policy.</li>
+                <li>You agree to the collection and use of information as described.</li>
+                <li>You understand that providing fake game codes or cheating will result in a permanent ban.</li>
+                <li>You understand that you can delete your account anytime.</li>
+            </ul>
+            
+            <p>If you do not agree with any part of this policy, please do not use our application.</p>
+        </div>
+
+        <!-- Summary Box -->
+        <div class="section" style="background: linear-gradient(135deg, #1a1a1a, #222); border: 1px solid var(--purple);">
+            <div class="section-title">
+                <i class="fas fa-star"></i>
+                <span>Privacy Policy Summary</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div>
+                    <i class="fas fa-check-circle" style="color: var(--success); margin-right: 8px;"></i>
+                    <strong>We Collect:</strong> Email, Password (hashed), Referral Code, Binance/Payoneer details
+                </div>
+                <div>
+                    <i class="fas fa-check-circle" style="color: var(--success); margin-right: 8px;"></i>
+                    <strong>We Store:</strong> Securely on Firebase (AES-256, TLS 1.3)
+                </div>
+                <div>
+                    <i class="fas fa-times-circle" style="color: var(--error); margin-right: 8px;"></i>
+                    <strong>We DON'T:</strong> Sell your data
+                </div>
+                <div>
+                    <i class="fas fa-times-circle" style="color: var(--error); margin-right: 8px;"></i>
+                    <strong>We DON'T:</strong> Share with marketers
+                </div>
+            </div>
+            <hr>
+            <p style="text-align: center; margin-bottom: 0; color: white;">✅ Your data is safe with us. Strong encryption. No selling. Fair play enforced.</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-links">
+                <a href="#" onclick="window.close(); return false;">
+                    <i class="fas fa-times-circle"></i> Close
+                </a>
+                <a href="#" onclick="window.history.back(); return false;">
+                    <i class="fas fa-arrow-left"></i> Go Back
+                </a>
+                <a href="mailto:earnforearnsuportteam@gmail.com">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+            <p>© 2026 Earn For Earn. All rights reserved.</p>
+            <p style="margin-top: 12px; font-size: 0.8rem; color: var(--text-secondary);">
+                <i class="fas fa-lock"></i> Strong Encryption • 
+                <i class="fas fa-database"></i> Firebase Secure Storage • 
+                <i class="fas fa-shield"></i> Privacy Protected
+            </p>
+            <p style="margin-top: 8px; font-size: 0.75rem;">App Version 2.1.0</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="button-group">
+            <button class="btn btn-primary" onclick="window.close()">
+                <i class="fas fa-check"></i> I Agree
+            </button>
+            <button class="btn" onclick="window.history.back()">
+                <i class="fas fa-arrow-left"></i> Back to App
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Close/back functionality
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                window.history.back();
+            }
+        });
+        
+        // Optional: Prevent right-click to protect content (disabled for better UX)
+        // document.addEventListener('contextmenu', e => e.preventDefault());
+    </script>
+</body>
+</html>
